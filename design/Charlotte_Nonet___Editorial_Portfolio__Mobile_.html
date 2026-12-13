@@ -1,0 +1,441 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charlotte Nonet — Mobile Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b03d1e41d8f8cea5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'dusty-pink': '#F2D5DC',
+        'chocolate': '#3E241C',
+        'warm-beige': '#EFE7DF',
+        'chrome-silver': '#D4D7DC',
+        'off-white': '#FAF6F3',
+        'deep-black': '#141110',
+        'light-primary': '#261009',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3E241C',
+        'light-on-primary-container': '#FAD7DF',
+        'light-secondary': '#72575E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FAD7DF',
+        'light-on-secondary-container': '#29161C',
+        'light-tertiary': '#001A17',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#152F2B',
+        'light-on-tertiary-container': '#CCE9E2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF6F3',
+        'light-on-background': '#1C1B1A',
+        'light-surface': '#FAF6F3',
+        'light-surface-dim': '#DDD9D6',
+        'light-surface-bright': '#FDF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F0',
+        'light-surface-container': '#EFE7DF',
+        'light-surface-container-high': '#E8DFD6',
+        'light-surface-container-highest': '#E5E2DF',
+        'light-on-surface': '#1C1B1A',
+        'light-surface-variant': '#F1DFDA',
+        'light-on-surface-variant': '#504441',
+        'light-outline': '#827470',
+        'light-outline-variant': '#D4C3BE',
+        'light-inverse-surface': '#141110',
+        'light-inverse-on-surface': '#FAF6F3',
+        'light-inverse-primary': '#E8BDB1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#E8BDB1',
+        'dark-on-primary': '#452A21',
+        'dark-primary-container': '#3E241C',
+        'dark-on-primary-container': '#FAD7DF',
+        'dark-secondary': '#E0BEC6',
+        'dark-on-secondary': '#402A31',
+        'dark-secondary-container': '#584047',
+        'dark-on-secondary-container': '#FDDAE2',
+        'dark-tertiary': '#B0CCC6',
+        'dark-on-tertiary': '#1B3531',
+        'dark-tertiary-container': '#152F2B',
+        'dark-on-tertiary-container': '#CCE9E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141110',
+        'dark-on-background': '#FAF6F3',
+        'dark-surface': '#141110',
+        'dark-surface-dim': '#141110',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1C1B1A',
+        'dark-surface-container': '#201F1E',
+        'dark-surface-container-high': '#2B2A28',
+        'dark-surface-container-highest': '#353533',
+        'dark-on-surface': '#FAF6F3',
+        'dark-surface-variant': '#504441',
+        'dark-on-surface-variant': '#D4C3BE',
+        'dark-outline': '#9D8D89',
+        'dark-outline-variant': '#504441',
+        'dark-inverse-surface': '#FAF6F3',
+        'dark-inverse-on-surface': '#1C1B1A',
+        'dark-inverse-primary': '#78574D',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Baskervville"', 'sans-serif'],
+        'script': ['"La Belle Aurore"', 'sans-serif'],
+        'headline': ['"Baskervville"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'script-lg': ['64px', { lineHeight: '72px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '300' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'surface-exit': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&amp;family=La+Belle+Aurore&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 01 — MOBILE 16:9 VIDEO HERO -->
+    <section id="hero" class="w-full flex flex-col bg-light-surface text-light-on-surface border-b border-light-outline-variant">
+      <header class="px-5 py-4 flex items-center justify-between gap-2 border-b border-light-outline-variant">
+        <svg class="w-5 h-5 text-chocolate shrink-0" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+          <path d="M16 0L19.5 12.5L32 16L19.5 19.5L16 32L12.5 19.5L0 16L12.5 12.5L16 0Z"></path>
+        </svg>
+        <nav aria-label="Mobile Navigation" class="flex items-center gap-1.5 flex-wrap justify-end">
+          <a href="#work" class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-1 font-label text-label-sm uppercase text-light-on-surface">WORK</a>
+          <a href="#cv" class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-1 font-label text-label-sm uppercase text-light-on-surface">CV</a>
+          <a href="#about" class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-1 font-label text-label-sm uppercase text-light-on-surface">ABOUT</a>
+          <a href="#contact" class="rounded-full bg-light-surface-container border border-light-outline-variant px-2.5 py-1 font-label text-label-sm uppercase text-light-on-surface">CONTACT</a>
+        </nav>
+      </header>
+
+      <div class="w-full aspect-video bg-light-surface-container-low overflow-hidden">
+        <video id="hero-runway-video-mobile" src="../../uploads/charlotte_nonet_16x9-f13461.mp4" poster="../../images/runway_poster.jpg" autoplay muted loop playsinline preload="auto" class="w-full h-full object-contain"></video>
+      </div>
+      <script>
+        (function () {
+          var v = document.getElementById('hero-runway-video-mobile');
+          if (!v) return;
+          v.muted = true;
+          v.playsInline = true;
+          var tryPlay = function () {
+            var p = v.play();
+            if (p && typeof p.catch === 'function') p.catch(function () {});
+          };
+          v.addEventListener('loadedmetadata', tryPlay);
+          v.addEventListener('canplay', tryPlay);
+          tryPlay();
+        })();
+      </script>
+
+      <div class="px-5 py-5 flex items-center justify-between gap-3">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase bg-dusty-pink text-chocolate px-2.5 py-1">DIGITAL DESIGNER / CREATIVE</p>
+        <a href="#work" class="inline-flex items-center gap-1.5 text-chocolate font-label text-label-sm uppercase">
+          <span>Scroll</span>
+          <span class="material-symbols-outlined text-body-sm" aria-hidden="true">south</span>
+        </a>
+      </div>
+    </section>
+
+    <main class="flex-1">
+      <!-- 03 — SELECTED WORK MOBILE -->
+      <section id="work" class="py-14 px-5 bg-light-surface">
+        <div class="flex items-center gap-3 mb-10">
+          <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface uppercase">SELECTED</h2>
+          <div class="flex-1 h-px bg-light-on-surface"></div>
+          <span data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface uppercase">WORK</span>
+        </div>
+
+        <div class="flex flex-col gap-10">
+          <article class="flex flex-col gap-3">
+            <div class="flex justify-between border-b border-light-outline-variant pb-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">01 — FEATURED</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">2026</span>
+            </div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxpCTRuuEXI34EoZZS0bsz3mwDZ3I_TH83xi2tfK4SjhzEmBvvIlBXvBSbW8PEawmHjPRUtL0_gR237ir7z59iokciR9skU0dkEhArpk5l9Ei28AuDFDZb8BGqx8eC_Hfwy4JbTCdU4W-JhGzHxRSa_U-UGrvF_GSBNs1SP1vIah6_m1ojfP9Oeo3EXc5vCVCzThfhfDlvZ-rujVkVKkxLAjhN-1I-S2v4NYu3htohQaRvTqKpx2k7qQ" alt="Voice App" class="w-full h-56 object-cover border border-light-outline-variant" data-stitch-original-src="b7983333ca152262===../../images/voice_app_hero.jpg">
+            <h3 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-light-on-surface">Voice App</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">UI/UX &amp; Creative Direction — Calm audio interaction &amp; mobile case study.</p>
+            <a href="../voice-app-case-study/VoiceAppCaseStudy.html" class="font-label text-label-sm uppercase text-chocolate border-b border-chocolate self-start pb-0.5">[ VIEW CASE STUDY ↗ ]</a>
+          </article>
+
+          <article class="flex flex-col gap-3">
+            <div class="flex justify-between border-b border-light-outline-variant pb-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">02</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">2025 – 2026</span>
+            </div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCreF6tFx179dDkyVrhE2zi5HZzgtI6j-y1QbgM7wF7GEM3ZC3jIbF5R1LHAI7bZpTm2oVOj7a5lKWaUGNDwXlMAS33j6gJT9_N7cjybvS6A8PlhTr-S1l9PVvdbf6va4C-APUad8qetuMGqKvRqYNOoJL0HBnQtRcPENs6EB7YUxI80LuMv7JNsPPJ8Sxc2zyeMbD0ZpW2_1Ji0nUoMyViVwQWjHmteY7UY1upLXXd07Jm4VJc" alt="AMI Paris runway show — VIP &amp; Celebrities" class="w-full h-56 object-cover object-center border border-light-outline-variant" data-stitch-original-src="171fc45bbdc75558===../../images/ami_vip_real.jpg">
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">AMI Paris — VIP &amp; Celebrities</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">International celebrity gifting, showroom coordination &amp; runway events.</p>
+          </article>
+
+          <article class="flex flex-col gap-3">
+            <div class="flex justify-between border-b border-light-outline-variant pb-1.5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">03</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">2024 – 2025</span>
+            </div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrASyAnMAAJ5dEYddtF0sP4ZQZvboc77LYntsTZ03w8wo2MqWBBCDTmNZXClBgSe1FONikAduOqG5LFrm0A1EAGWBBbzV25C8Y-neMbETTucWK7bHLKMYnCrpFCYefYMXlQDpC7V2HoI69kESSpmLnzkcbo5QBWdFetJLiO1QwcMcC3OQ7hcdBKrlo6BIbUhoZqE7dOqzSuSqsJD8qyJdwL_bd--9H8F46E9_kppjwbGhYx9daY" alt="Jonak backstage editorial shoot in Paris" class="w-full h-56 object-cover object-top border border-light-outline-variant" data-stitch-original-src="6860c457642ab0f3===../../images/jonak_real.jpg">
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Jonak — Digital &amp; PR</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Video content, editorial shoots, influencer gifting &amp; press loans.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 06 — ABOUT MOBILE (CHROME SILVER) -->
+      <section id="about" class="py-14 px-5 bg-chrome-silver flex flex-col gap-6">
+        <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-deep-black">HI, I&#39;M CHARLOTTE</h2>
+        <div class="bg-off-white p-3 pb-8 border border-deep-black/15 max-w-[260px] mx-auto rotate-1">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiUx7o4UsQqaKNEIGr1P-aLt5Xl2HuJvdzfyNhyIy1HA8T_5r-6d5qPNPfnL1c2Jlxj9eXw5BopVVlZWMyhbv8mum0Pa4Rs6euS_1JS1QHV__7wa6zIhuiQ-zlO_0LA1DWEb0LAEXGz1FOvNfFAUfWmUj2EHJicV4XHcygmH78XpFoNqC0zyhMBJ8vFAvHJZqsGIshov5_cMCb8L2xQJABKQAv7eI22ieu669zSvnVjkaSxJ94sKYRJHnj4Q" alt="Charlotte Nonet" class="w-full aspect-square object-cover grayscale" data-stitch-original-src="1f69b2efd302906f===../../images/charlotte_portrait.jpg">
+          <p class="font-script text-headline-sm text-chocolate text-center mt-3">Paris — Creative Studio</p>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-deep-black">
+          Master 2 student at EFAP Paris expanding from fashion (AMI Paris, Jonak) into beauty and cosmetics. Available for a 6-month internship starting April 2027.
+        </p>
+      </section>
+
+      <!-- 05 — CV MOBILE (INTERACTIVE EXPERIENCE TIMELINE WITH MEDIA) -->
+      <section id="cv" class="py-14 px-5 bg-light-surface-container flex flex-col gap-6">
+        <div class="flex flex-col gap-2">
+          <h2 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface">CURRICULUM VITAE</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Sélectionnez une expérience pour afficher les missions et médias associés.</p>
+        </div>
+
+        <div id="experience-timeline" class="relative flex flex-col gap-4 border-l border-light-outline-variant pl-5 ml-1.5">
+
+          <!-- 01: AMI PARIS VIP (Expanded by default) -->
+          <article class="timeline-item relative" data-active="true">
+            <span class="timeline-dot absolute -left-[25px] top-2 w-2.5 h-2.5 rounded-full bg-chocolate ring-4 ring-light-surface-container transition-colors"></span>
+            <button type="button" aria-expanded="true" class="timeline-trigger w-full text-left flex items-start justify-between gap-3 py-1 group">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase tracking-wider text-chocolate">09/2025 – 02/2026 • Paris</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface text-balance">AMI PARIS — Assistante VIP &amp; Célébrités</h3>
+              </div>
+              <span class="timeline-icon shrink-0 w-7 h-7 flex items-center justify-center border border-chocolate/30 text-chocolate font-label text-body-md bg-off-white">−</span>
+            </button>
+            <div class="timeline-panel mt-3 flex flex-col gap-3 bg-off-white border border-light-outline-variant p-3.5">
+              <div class="relative overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCreF6tFx179dDkyVrhE2zi5HZzgtI6j-y1QbgM7wF7GEM3ZC3jIbF5R1LHAI7bZpTm2oVOj7a5lKWaUGNDwXlMAS33j6gJT9_N7cjybvS6A8PlhTr-S1l9PVvdbf6va4C-APUad8qetuMGqKvRqYNOoJL0HBnQtRcPENs6EB7YUxI80LuMv7JNsPPJ8Sxc2zyeMbD0ZpW2_1Ji0nUoMyViVwQWjHmteY7UY1upLXXd07Jm4VJc" alt="AMI Paris runway show — VIP &amp; Celebrities" class="w-full h-44 object-cover object-center" data-stitch-original-src="171fc45bbdc75558===../../images/ami_vip_real.jpg">
+                <span class="absolute bottom-2 left-2 px-2 py-0.5 bg-deep-black/75 text-off-white font-label text-label-sm uppercase">Défilé &amp; VIP Paris</span>
+              </div>
+              <ul class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface-variant list-disc pl-4">
+                <li>Gestion des demandes, envois et retours shoppings VIP (Fr. &amp; Inter.).</li>
+                <li>Giftings célébrités internationaux &amp; suivi des retombées presse.</li>
+                <li>Gestion des samples sets bureaux VIP &amp; soutien évènementiel défilés.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 02: SAVE (South Africa) -->
+          <article class="timeline-item relative" data-active="false">
+            <span class="timeline-dot absolute -left-[25px] top-2 w-2.5 h-2.5 rounded-full bg-light-surface-container border border-chocolate/50 ring-4 ring-light-surface-container transition-colors"></span>
+            <button type="button" aria-expanded="false" class="timeline-trigger w-full text-left flex items-start justify-between gap-3 py-1 group">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">03/2024 &amp; 06–07/2025 • Afrique du Sud</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface text-balance">SAVE — Bénévolat Éducatif</h3>
+              </div>
+              <span class="timeline-icon shrink-0 w-7 h-7 flex items-center justify-center border border-light-outline-variant text-light-on-surface font-label text-body-md bg-off-white">+</span>
+            </button>
+            <div class="timeline-panel hidden mt-3 flex-col gap-3 bg-off-white border border-light-outline-variant p-3.5">
+              <div class="bg-dusty-pink/60 border border-chocolate/15 p-3 flex items-center justify-between">
+                <span class="font-script text-headline-sm text-chocolate">Impact &amp; Transmission</span>
+                <span class="font-label text-label-sm uppercase text-chocolate">2 Missions</span>
+              </div>
+              <ul class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface-variant list-disc pl-4">
+                <li>Cours d&#39;anglais à des enfants &amp; soutien quotidien aux professeurs.</li>
+                <li>Animation d&#39;activités manuelles, sportives et culturelles.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 03: JONAK -->
+          <article class="timeline-item relative" data-active="false">
+            <span class="timeline-dot absolute -left-[25px] top-2 w-2.5 h-2.5 rounded-full bg-light-surface-container border border-chocolate/50 ring-4 ring-light-surface-container transition-colors"></span>
+            <button type="button" aria-expanded="false" class="timeline-trigger w-full text-left flex items-start justify-between gap-3 py-1 group">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">09/2024 – 02/2025 • Paris</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface text-balance">JONAK — Community Management &amp; RP</h3>
+              </div>
+              <span class="timeline-icon shrink-0 w-7 h-7 flex items-center justify-center border border-light-outline-variant text-light-on-surface font-label text-body-md bg-off-white">+</span>
+            </button>
+            <div class="timeline-panel hidden mt-3 flex-col gap-3 bg-off-white border border-light-outline-variant p-3.5">
+              <div class="relative overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrASyAnMAAJ5dEYddtF0sP4ZQZvboc77LYntsTZ03w8wo2MqWBBCDTmNZXClBgSe1FONikAduOqG5LFrm0A1EAGWBBbzV25C8Y-neMbETTucWK7bHLKMYnCrpFCYefYMXlQDpC7V2HoI69kESSpmLnzkcbo5QBWdFetJLiO1QwcMcC3OQ7hcdBKrlo6BIbUhoZqE7dOqzSuSqsJD8qyJdwL_bd--9H8F46E9_kppjwbGhYx9daY" alt="Jonak Parisian editorial shoot" class="w-full h-44 object-cover object-top" data-stitch-original-src="6860c457642ab0f3===../../images/jonak_real.jpg">
+                <span class="absolute bottom-2 left-2 px-2 py-0.5 bg-deep-black/75 text-off-white font-label text-label-sm uppercase">Shooting Éditorial Paris</span>
+              </div>
+              <ul class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface-variant list-disc pl-4">
+                <li>Animation réseaux sociaux, création vidéo &amp; contenus UGC.</li>
+                <li>Coordination Dresscode, prêts de presse &amp; giftings influenceurs.</li>
+                <li>Shootings éditoriaux, newsletters &amp; retouche packshots.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 04: AMI PARIS MARKETING 360 -->
+          <article class="timeline-item relative" data-active="false">
+            <span class="timeline-dot absolute -left-[25px] top-2 w-2.5 h-2.5 rounded-full bg-light-surface-container border border-chocolate/50 ring-4 ring-light-surface-container transition-colors"></span>
+            <button type="button" aria-expanded="false" class="timeline-trigger w-full text-left flex items-start justify-between gap-3 py-1 group">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">01/2024 – 02/2024 • Paris</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface text-balance">AMI PARIS — Stage Marketing 360</h3>
+              </div>
+              <span class="timeline-icon shrink-0 w-7 h-7 flex items-center justify-center border border-light-outline-variant text-light-on-surface font-label text-body-md bg-off-white">+</span>
+            </button>
+            <div class="timeline-panel hidden mt-3 flex-col gap-3 bg-off-white border border-light-outline-variant p-3.5">
+              <div class="relative overflow-hidden border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCclcmh704Kfw5zpli0f3ODHpAgazDauhqegqLgYEFvgKo9mw6I-iAtJuUbFA6astx3OgmfXr3vkrW_9yjHgBOZTWZYgFWJlqno06HTen8qZxr529ukinzLr3uwZooYCU9RVJ_08Yl7FnVouxrEyLcxOq8Vr1XmTg0z1VJSO_DoOnJl3oGbFyFc0kWLVw59Hfd4ohSC-UeLiNI1wnwoKixeFv8KSugCz-_7MSvmGnX0gXNtITl50e5H4mRu" alt="AMI Paris Backstage Paris Fashion Week" class="w-full h-44 object-cover object-center" data-stitch-original-src="783ac1b0bc3c3ea5===../../images/ami_pfw_backstage.jpg">
+                <span class="absolute bottom-2 left-2 px-2 py-0.5 bg-deep-black/75 text-off-white font-label text-label-sm uppercase">Backstage PFW</span>
+              </div>
+              <ul class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface-variant list-disc pl-4">
+                <li>Opérations marketing 360° &amp; suivi du calendrier annuel.</li>
+                <li>Assets de campagne, reports mensuels &amp; benchmark concurrence.</li>
+                <li>Soutien opérationnel lors du défilé Paris Fashion Week.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 05: EDUCATION -->
+          <article class="timeline-item relative" data-active="false">
+            <span class="timeline-dot absolute -left-[25px] top-2 w-2.5 h-2.5 rounded-full bg-light-surface-container border border-chocolate/50 ring-4 ring-light-surface-container transition-colors"></span>
+            <button type="button" aria-expanded="false" class="timeline-trigger w-full text-left flex items-start justify-between gap-3 py-1 group">
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">2022 – 2027 • Paris &amp; Nagoya</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface text-balance">EFAP Paris (M2) &amp; Aichi Shukutoku Univ.</h3>
+              </div>
+              <span class="timeline-icon shrink-0 w-7 h-7 flex items-center justify-center border border-light-outline-variant text-light-on-surface font-label text-body-md bg-off-white">+</span>
+            </button>
+            <div class="timeline-panel hidden mt-3 flex-col gap-2.5 bg-off-white border border-light-outline-variant p-3.5">
+              <p class="font-body text-body-sm text-light-on-surface"><strong>EFAP Paris (2022 – 2027)</strong> — Master 2 Communication &amp; Marketing Stratégique (Programme en anglais).</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant"><strong>Aichi Shukutoku University, Nagoya, Japon (Avril – Août 2026)</strong> — Échange universitaire international.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 08 — CONTACT MOBILE -->
+      <section id="contact" class="py-14 px-5 bg-light-surface-container-high">
+        <div class="bg-dusty-pink text-chocolate p-6 border border-chocolate/15 flex flex-col gap-4">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-display text-headline-lg-mobile text-chocolate">HAVE A PROJECT IN MIND?</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-chocolate">Let&#39;s create something meaningful together.</p>
+          <a href="mailto:charlotte.nonet@efap.com" class="font-body text-body-sm text-chocolate underline">charlotte.nonet@efap.com</a>
+          <a href="https://www.linkedin.com/in/charlotte-nonet" class="font-body text-body-sm text-chocolate underline">linkedin.com/in/charlotte-nonet</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-light-surface border-t border-light-outline-variant py-6 px-5 text-center">
+      <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">CHARLOTTE NONET • Digital Creative Portfolio © 2026</p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var items = document.querySelectorAll('#experience-timeline .timeline-item');
+      items.forEach(function (item) {
+        var trigger = item.querySelector('.timeline-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', function () {
+          var isOpen = trigger.getAttribute('aria-expanded') === 'true';
+          items.forEach(function (other) {
+            var otherTrigger = other.querySelector('.timeline-trigger');
+            var otherPanel = other.querySelector('.timeline-panel');
+            var otherIcon = other.querySelector('.timeline-icon');
+            var otherDot = other.querySelector('.timeline-dot');
+            if (!otherTrigger || !otherPanel) return;
+            otherTrigger.setAttribute('aria-expanded', 'false');
+            otherPanel.classList.add('hidden');
+            otherPanel.classList.remove('flex');
+            other.setAttribute('data-active', 'false');
+            if (otherIcon) otherIcon.textContent = '+';
+            if (otherDot) {
+              otherDot.classList.remove('bg-chocolate');
+              otherDot.classList.add('bg-light-surface-container', 'border', 'border-chocolate/50');
+            }
+          });
+          if (!isOpen) {
+            var panel = item.querySelector('.timeline-panel');
+            var icon = item.querySelector('.timeline-icon');
+            var dot = item.querySelector('.timeline-dot');
+            trigger.setAttribute('aria-expanded', 'true');
+            if (panel) {
+              panel.classList.remove('hidden');
+              panel.classList.add('flex');
+            }
+            item.setAttribute('data-active', 'true');
+            if (icon) icon.textContent = '−';
+            if (dot) {
+              dot.classList.add('bg-chocolate');
+              dot.classList.remove('bg-light-surface-container', 'border', 'border-chocolate/50');
+            }
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Charlotte Nonet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b03d1e41d8f8cea5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'dusty-pink': '#F2D5DC',
+        'chocolate': '#3E241C',
+        'warm-beige': '#EFE7DF',
+        'chrome-silver': '#D4D7DC',
+        'off-white': '#FAF6F3',
+        'deep-black': '#141110',
+        'light-primary': '#261009',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3E241C',
+        'light-on-primary-container': '#FAD7DF',
+        'light-secondary': '#72575E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FAD7DF',
+        'light-on-secondary-container': '#29161C',
+        'light-tertiary': '#001A17',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#152F2B',
+        'light-on-tertiary-container': '#CCE9E2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF6F3',
+        'light-on-background': '#1C1B1A',
+        'light-surface': '#FAF6F3',
+        'light-surface-dim': '#DDD9D6',
+        'light-surface-bright': '#FDF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F0',
+        'light-surface-container': '#EFE7DF',
+        'light-surface-container-high': '#E8DFD6',
+        'light-surface-container-highest': '#E5E2DF',
+        'light-on-surface': '#1C1B1A',
+        'light-surface-variant': '#F1DFDA',
+        'light-on-surface-variant': '#504441',
+        'light-outline': '#827470',
+        'light-outline-variant': '#D4C3BE',
+        'light-inverse-surface': '#141110',
+        'light-inverse-on-surface': '#FAF6F3',
+        'light-inverse-primary': '#E8BDB1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#E8BDB1',
+        'dark-on-primary': '#452A21',
+        'dark-primary-container': '#3E241C',
+        'dark-on-primary-container': '#FAD7DF',
+        'dark-secondary': '#E0BEC6',
+        'dark-on-secondary': '#402A31',
+        'dark-secondary-container': '#584047',
+        'dark-on-secondary-container': '#FDDAE2',
+        'dark-tertiary': '#B0CCC6',
+        'dark-on-tertiary': '#1B3531',
+        'dark-tertiary-container': '#152F2B',
+        'dark-on-tertiary-container': '#CCE9E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141110',
+        'dark-on-background': '#FAF6F3',
+        'dark-surface': '#141110',
+        'dark-surface-dim': '#141110',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1C1B1A',
+        'dark-surface-container': '#201F1E',
+        'dark-surface-container-high': '#2B2A28',
+        'dark-surface-container-highest': '#353533',
+        'dark-on-surface': '#FAF6F3',
+        'dark-surface-variant': '#504441',
+        'dark-on-surface-variant': '#D4C3BE',
+        'dark-outline': '#9D8D89',
+        'dark-outline-variant': '#504441',
+        'dark-inverse-surface': '#FAF6F3',
+        'dark-inverse-on-surface': '#1C1B1A',
+        'dark-inverse-primary': '#78574D',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Baskervville"', 'sans-serif'],
+        'script': ['"La Belle Aurore"', 'sans-serif'],
+        'headline': ['"Baskervville"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'script-lg': ['64px', { lineHeight: '72px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '300' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'surface-exit': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&amp;family=La+Belle+Aurore&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .grain-overlay {
+      background-image: radial-gradient(rgba(20, 17, 16, 0.05) 1px, transparent 0);
+      background-size: 3px 3px;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-dusty-pink selection:text-chocolate">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Editorial Header Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 py-5 flex items-center justify-between gap-6">
+        <a href="../charlotte-portfolio-desktop/CharlotteNonetPortfolio.html" class="inline-flex items-center gap-3 text-light-on-surface hover:text-chocolate transition-colors duration-state-change">
+          <svg class="w-5 h-5 text-chocolate" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+            <path d="M16 0L19.5 12.5L32 16L19.5 19.5L16 32L12.5 19.5L0 16L12.5 12.5L16 0Z"></path>
+          </svg>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest">CHARLOTTE NONET</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="flex items-center gap-2 sm:gap-3 flex-wrap justify-end">
+          <a href="../work/Work.html" class="rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-sm uppercase text-light-on-surface hover:bg-dusty-pink hover:text-chocolate hover:border-chocolate transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">WORK</span>
+          </a>
+          <a href="../cv/CurriculumVitae.html" class="rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-sm uppercase text-light-on-surface hover:bg-dusty-pink hover:text-chocolate hover:border-chocolate transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">CV</span>
+          </a>
+          <a href="../about/AboutCharlotte.html" aria-current="page" class="rounded-full bg-dusty-pink border border-chocolate px-4 py-1.5 font-label text-label-sm uppercase text-chocolate">
+            <span data-design-text-token="label-sm">ABOUT</span>
+          </a>
+          <a href="../contact/Contact.html" class="rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-sm uppercase text-light-on-surface hover:bg-dusty-pink hover:text-chocolate hover:border-chocolate transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">CONTACT</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- ABOUT CHARLOTTE (BRUSHED CHROME SILVER) -->
+      <section class="relative py-24 md:py-32 bg-chrome-silver overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAiwnegDclUfShc2UTVoPEn3o7Ky6x_wcSrkPXASKMOYy2npgu9_7Dk-XEwOp1tfKedIH5jfkrRqJuqkQshjEHSvMbARAGZJMFeYdCOg-IFwPywFBGtNiOBIlDv-woz3HULYlev24Ct3uWUeZ5WJki98-0Wj2isG9MoXAJHciDDqWFHMR6k7oFrMnrIj_inoRMQoc1rq2WdQYDsGRgH-Ea10SNqQ_BXtTSQ9CsHrHHk2vNF8hRb-YOjKfTH" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-55 pointer-events-none" data-stitch-original-src="0bc331edb1905ed9===../../images/chrome_silver_bg.jpg">
+        <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+
+          <div class="md:col-span-7 flex flex-col gap-6">
+            <div class="flex flex-wrap items-center gap-3">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-deep-black">
+                HI, I&#39;M
+              </h1>
+              <div class="flex items-center gap-1.5 flex-wrap" aria-label="Charlotte">
+                <span class="w-9 h-9 rounded-full bg-off-white border border-deep-black/20 inline-flex items-center justify-center font-label text-label-lg text-deep-black -rotate-6">C</span>
+                <span class="w-9 h-9 rounded-full bg-off-white border border-deep-black/20 inline-flex items-center justify-center font-label text-label-lg text-deep-black rotate-3 -translate-y-1">H</span>
+                <span class="w-9 h-9 rounded-full bg-off-white border border-deep-black/20 inline-flex items-center justify-center font-label text-label-lg text-deep-black -rotate-3 translate-y-0.5">A</span>
+                <span class="w-9 h-9 rounded-full bg-off-white border border-deep-black/20 inline-flex items-center justify-center font-label text-label-lg text-deep-black rotate-6 -translate-y-1">R</span>
+                <span class="w-9 h-9 rounded-full bg-off-white border border-deep-black/20 inline-flex items-center justify-center font-label text-label-lg text-deep-black -rotate-6">L</span>
+                <span class="w-9 h-9 rounded-full bg-off-white border border-deep-black/20 inline-flex items-center justify-center font-label text-label-lg text-deep-black rotate-3 translate-y-0.5">O</span>
+                <span class="w-9 h-9 rounded-full bg-off-white border border-deep-black/20 inline-flex items-center justify-center font-label text-label-lg text-deep-black -rotate-3 -translate-y-1">T</span>
+                <span class="w-9 h-9 rounded-full bg-off-white border border-deep-black/20 inline-flex items-center justify-center font-label text-label-lg text-deep-black rotate-6">T</span>
+                <span class="w-9 h-9 rounded-full bg-off-white border border-deep-black/20 inline-flex items-center justify-center font-label text-label-lg text-deep-black -rotate-3">E</span>
+              </div>
+            </div>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-deep-black max-w-prose text-pretty">
+              Master 2 student in Strategic Communication &amp; Marketing at EFAP Paris. Following hands-on experiences in the fashion industry at AMI Paris and Jonak, I am expanding my creative and strategic skillset into the beauty and cosmetics sector.
+            </p>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-chocolate max-w-prose text-pretty italic">
+              « Après plusieurs expériences dans l&#39;univers de la mode, je souhaite élargir mes compétences au secteur de la beauté et de la cosmétique, à travers un stage de fin d&#39;étude de 6 mois en communication et marketing à partir d&#39;avril 2027. »
+            </p>
+
+            <div class="flex flex-wrap gap-2.5 pt-2">
+              <span class="inline-flex items-center rounded-full border border-deep-black bg-off-white/75 px-4 py-1.5 font-body text-body-sm text-deep-black">EFAP Paris M2</span>
+              <span class="inline-flex items-center rounded-full border border-deep-black bg-off-white/75 px-4 py-1.5 font-body text-body-sm text-deep-black">Fashion &amp; Beauty</span>
+              <span class="inline-flex items-center rounded-full border border-deep-black bg-off-white/75 px-4 py-1.5 font-body text-body-sm text-deep-black">Nagoya Exchange 2026</span>
+              <span class="inline-flex items-center rounded-full border border-deep-black bg-dusty-pink px-4 py-1.5 font-body text-body-sm text-chocolate">Internship April 2027</span>
+            </div>
+          </div>
+
+          <div class="md:col-span-5 flex justify-center">
+            <div class="relative bg-off-white p-4 pb-12 border border-deep-black/15 rotate-2 max-w-xs w-full">
+              <svg class="w-8 h-14 text-light-outline absolute -top-6 right-8 pointer-events-none" viewBox="0 0 32 56" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M22 14V40C22 45.5 17.5 50 12 50C6.5 50 2 45.5 2 40V12C2 5.4 7.4 0 14 0C20.6 0 26 5.4 26 12V36C26 39.3 23.3 42 20 42C16.7 42 14 39.3 14 36V14"></path>
+              </svg>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiUx7o4UsQqaKNEIGr1P-aLt5Xl2HuJvdzfyNhyIy1HA8T_5r-6d5qPNPfnL1c2Jlxj9eXw5BopVVlZWMyhbv8mum0Pa4Rs6euS_1JS1QHV__7wa6zIhuiQ-zlO_0LA1DWEb0LAEXGz1FOvNfFAUfWmUj2EHJicV4XHcygmH78XpFoNqC0zyhMBJ8vFAvHJZqsGIshov5_cMCb8L2xQJABKQAv7eI22ieu669zSvnVjkaSxJ94sKYRJHnj4Q" alt="Portrait of Charlotte Nonet" class="w-full aspect-square object-cover grayscale" data-stitch-original-src="1f69b2efd302906f===../../images/charlotte_portrait.jpg">
+              <p data-design-text-token="headline-md" class="font-script text-headline-md text-chocolate mt-4 text-center">
+                Paris — Creative Studio
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SKILLS & CREATIVE APPROACH -->
+      <section class="py-24 bg-light-surface grain-overlay">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-12">
+          <div class="md:col-span-2 flex md:items-center md:justify-center">
+            <h2 data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-light-on-surface uppercase tracking-wider md:-rotate-90 md:whitespace-nowrap">
+              WHAT I DO
+            </h2>
+          </div>
+
+          <div class="md:col-span-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-12">
+            <div class="flex flex-col gap-3 border-t border-light-outline-variant pt-4">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-chocolate">Digital Design</h3>
+              <ul class="font-body text-body-md text-light-on-surface-variant flex flex-col gap-1.5">
+                <li>• Video Content Creation</li>
+                <li>• Editorial Shootings</li>
+                <li>• Photo Retouching (Packshots)</li>
+                <li>• Newsletters &amp; Editorial Copy</li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-3 border-t border-light-outline-variant pt-4">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-chocolate">UI / UX</h3>
+              <ul class="font-body text-body-md text-light-on-surface-variant flex flex-col gap-1.5">
+                <li>• Voice App Architecture</li>
+                <li>• User Flows &amp; Wireframes</li>
+                <li>• Interface Design</li>
+                <li>• Interactive Prototypes</li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-3 border-t border-light-outline-variant pt-4">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-chocolate">Creative Direction</h3>
+              <ul class="font-body text-body-md text-light-on-surface-variant flex flex-col gap-1.5">
+                <li>• VIP &amp; Celebrity Gifting</li>
+                <li>• Fashion Week Runway Support</li>
+                <li>• Influencer &amp; Press Relations</li>
+                <li>• Brand Activation &amp; 360°</li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-3 border-t border-light-outline-variant pt-4">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-chocolate">Design Tools</h3>
+              <ul class="font-body text-body-md text-light-on-surface-variant flex flex-col gap-1.5">
+                <li>• Adobe Photoshop</li>
+                <li>• Adobe Illustrator</li>
+                <li>• Adobe InDesign</li>
+                <li>• Microsoft Office Suite</li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-3 border-t border-light-outline-variant pt-4">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-chocolate">Marketing &amp; Strategy</h3>
+              <ul class="font-body text-body-md text-light-on-surface-variant flex flex-col gap-1.5">
+                <li>• Marketing 360° &amp; Activation</li>
+                <li>• Strategic &amp; Competitive Watch</li>
+                <li>• Community Management &amp; UGC</li>
+                <li>• Annual Marketing Calendars</li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col gap-3 border-t border-light-outline-variant pt-4">
+              <h3 data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-chocolate">Languages &amp; Mindset</h3>
+              <ul class="font-body text-body-md text-light-on-surface-variant flex flex-col gap-1.5">
+                <li>• English (B2) / Spanish (A2)</li>
+                <li>• Japanese (A1) / French (Native)</li>
+                <li>• Curiosity &amp; Creativity</li>
+                <li>• Team Spirit &amp; Adaptability</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-light-surface border-t border-light-outline-variant py-8 px-6 md:px-12">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface">CHARLOTTE NONET</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Digital Creative Portfolio • © 2026</p>
+        <div class="flex items-center gap-6">
+          <a href="mailto:charlotte.nonet@efap.com" class="font-label text-label-sm uppercase text-light-on-surface hover:text-chocolate">Email</a>
+          <a href="https://www.linkedin.com/in/charlotte-nonet" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm uppercase text-light-on-surface hover:text-chocolate">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

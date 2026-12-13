@@ -1,0 +1,6 @@
+{
+  "name": "Charlotte Nonet — Editorial Portfolio",
+  "description": "Digital Creative Portfolio of Charlotte Nonet — Fashion, Beauty & Digital Product Direction, UI/UX Case Study, and Curriculum Vitae.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

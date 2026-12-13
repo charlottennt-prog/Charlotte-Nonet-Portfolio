@@ -1,0 +1,411 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voice App Case Study — Charlotte Nonet</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b03d1e41d8f8cea5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'dusty-pink': '#F2D5DC',
+        'chocolate': '#3E241C',
+        'warm-beige': '#EFE7DF',
+        'chrome-silver': '#D4D7DC',
+        'off-white': '#FAF6F3',
+        'deep-black': '#141110',
+        'light-primary': '#261009',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3E241C',
+        'light-on-primary-container': '#FAD7DF',
+        'light-secondary': '#72575E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FAD7DF',
+        'light-on-secondary-container': '#29161C',
+        'light-tertiary': '#001A17',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#152F2B',
+        'light-on-tertiary-container': '#CCE9E2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF6F3',
+        'light-on-background': '#1C1B1A',
+        'light-surface': '#FAF6F3',
+        'light-surface-dim': '#DDD9D6',
+        'light-surface-bright': '#FDF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F0',
+        'light-surface-container': '#EFE7DF',
+        'light-surface-container-high': '#E8DFD6',
+        'light-surface-container-highest': '#E5E2DF',
+        'light-on-surface': '#1C1B1A',
+        'light-surface-variant': '#F1DFDA',
+        'light-on-surface-variant': '#504441',
+        'light-outline': '#827470',
+        'light-outline-variant': '#D4C3BE',
+        'light-inverse-surface': '#141110',
+        'light-inverse-on-surface': '#FAF6F3',
+        'light-inverse-primary': '#E8BDB1',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#E8BDB1',
+        'dark-on-primary': '#452A21',
+        'dark-primary-container': '#3E241C',
+        'dark-on-primary-container': '#FAD7DF',
+        'dark-secondary': '#E0BEC6',
+        'dark-on-secondary': '#402A31',
+        'dark-secondary-container': '#584047',
+        'dark-on-secondary-container': '#FDDAE2',
+        'dark-tertiary': '#B0CCC6',
+        'dark-on-tertiary': '#1B3531',
+        'dark-tertiary-container': '#152F2B',
+        'dark-on-tertiary-container': '#CCE9E2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141110',
+        'dark-on-background': '#FAF6F3',
+        'dark-surface': '#141110',
+        'dark-surface-dim': '#141110',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1C1B1A',
+        'dark-surface-container': '#201F1E',
+        'dark-surface-container-high': '#2B2A28',
+        'dark-surface-container-highest': '#353533',
+        'dark-on-surface': '#FAF6F3',
+        'dark-surface-variant': '#504441',
+        'dark-on-surface-variant': '#D4C3BE',
+        'dark-outline': '#9D8D89',
+        'dark-outline-variant': '#504441',
+        'dark-inverse-surface': '#FAF6F3',
+        'dark-inverse-on-surface': '#1C1B1A',
+        'dark-inverse-primary': '#78574D',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Baskervville"', 'sans-serif'],
+        'script': ['"La Belle Aurore"', 'sans-serif'],
+        'headline': ['"Baskervville"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'script-lg': ['64px', { lineHeight: '72px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '300' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '300' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.8px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'surface-exit': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&amp;family=La+Belle+Aurore&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-dusty-pink selection:text-chocolate">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Editorial Header Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 py-5 flex items-center justify-between gap-4">
+        <a href="../charlotte-portfolio-desktop/CharlotteNonetPortfolio.html" class="inline-flex items-center gap-2 font-label text-label-sm uppercase text-light-on-surface hover:text-chocolate">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">west</span>
+          <span>Back to Portfolio</span>
+        </a>
+
+        <nav aria-label="Case Study Navigation" class="hidden md:flex items-center gap-3">
+          <a href="../work/Work.html" class="rounded-full border border-light-outline-variant px-4 py-1 font-label text-label-sm uppercase text-light-on-surface hover:bg-dusty-pink">WORK</a>
+          <a href="../cv/CurriculumVitae.html" class="rounded-full border border-light-outline-variant px-4 py-1 font-label text-label-sm uppercase text-light-on-surface hover:bg-dusty-pink">CV</a>
+          <a href="../about/AboutCharlotte.html" class="rounded-full border border-light-outline-variant px-4 py-1 font-label text-label-sm uppercase text-light-on-surface hover:bg-dusty-pink">ABOUT</a>
+          <a href="../contact/Contact.html" class="rounded-full border border-light-outline-variant px-4 py-1 font-label text-label-sm uppercase text-light-on-surface hover:bg-dusty-pink">CONTACT</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 01 — PROJECT INTRODUCTION HERO -->
+      <section class="py-16 md:py-24 max-w-7xl mx-auto px-6 md:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end mb-12">
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">Case Study 01 • Digital Product</span>
+            <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-light-on-surface">
+              Voice App
+            </h1>
+            <p data-design-text-token="script-lg" class="font-script text-script-lg-mobile md:text-script-lg text-chocolate -mt-4">
+              Designing calm audio rituals
+            </p>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-3 gap-4 border-t border-light-outline-variant pt-4">
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant block">Role</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">UI/UX &amp; Creative Direction</span>
+            </div>
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant block">Year</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums">2026</span>
+            </div>
+            <div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant block">Live App</span>
+              <a href="https://charlotte-s-assistant.vercel.app/" target="_blank" rel="noopener noreferrer" data-design-text-token="body-md" class="font-body text-body-md text-chocolate underline hover:opacity-70">Open Prototype ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Editorial Composition -->
+        <div class="relative border border-light-outline-variant bg-light-surface-container-lowest p-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxpCTRuuEXI34EoZZS0bsz3mwDZ3I_TH83xi2tfK4SjhzEmBvvIlBXvBSbW8PEawmHjPRUtL0_gR237ir7z59iokciR9skU0dkEhArpk5l9Ei28AuDFDZb8BGqx8eC_Hfwy4JbTCdU4W-JhGzHxRSa_U-UGrvF_GSBNs1SP1vIah6_m1ojfP9Oeo3EXc5vCVCzThfhfDlvZ-rujVkVKkxLAjhN-1I-S2v4NYu3htohQaRvTqKpx2k7qQ" alt="Voice App editorial device photography" class="w-full h-96 md:h-[520px] object-cover" data-stitch-original-src="b7983333ca152262===../../images/voice_app_hero.jpg">
+          <div class="bg-dusty-pink/85 border border-chocolate/20 p-6 md:max-w-md md:absolute md:bottom-8 md:right-8">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-chocolate">
+              [Project Introduction Placeholder — Replace with Charlotte&#39;s exact app pitch, target audience, and product vision once finalized.]
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02, 03, 04 — CONTEXT, PROBLEM STATEMENT & OBJECTIVES -->
+      <section class="py-20 bg-light-surface-container border-y border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-3 gap-10">
+          <article class="flex flex-col gap-3 border-t border-light-on-surface pt-5">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">02 — Context</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Why Voice Now</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              [Context Placeholder — Describe the cultural, fashion, or everyday lifestyle context that sparked the Voice App concept.]
+            </p>
+          </article>
+
+          <article class="flex flex-col gap-3 border-t border-light-on-surface pt-5">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">03 — Problem Statement</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Friction in Screen-First Tools</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              [Problem Statement Placeholder — Detail the specific user pain point Charlotte identified during discovery.]
+            </p>
+          </article>
+
+          <article class="flex flex-col gap-3 border-t border-light-on-surface pt-5">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">04 — Objectives</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Design Goals</h2>
+            <ul class="font-body text-body-md text-light-on-surface-variant flex flex-col gap-1.5">
+              <li>• [Objective 1: Effortless voice capture]</li>
+              <li>• [Objective 2: Editorial visual calm]</li>
+              <li>• [Objective 3: Clear audio feedback]</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 05 & 06 — USER EXPERIENCE & DESIGN PROCESS (CHROME SILVER SECTION) -->
+      <section class="py-20 bg-chrome-silver/60 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-16">
+            <div class="lg:col-span-5">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">05 — User Experience</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-black mt-2">
+                An Intimate, Hands-Free Rhythm
+              </h2>
+            </div>
+            <div class="lg:col-span-7 flex items-center">
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-deep-black">
+                [User Experience Placeholder — Explain how the app balances spoken interaction with glanceable visual confirmation, minimizing cognitive load.]
+              </p>
+            </div>
+          </div>
+
+          <!-- 06 — DESIGN PROCESS (4-STEP EDITORIAL FLOW) -->
+          <div class="border-t border-deep-black/20 pt-10">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate block mb-6">06 — Design Process</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div class="bg-off-white border border-deep-black/15 p-6 flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate tabular-nums">01 — Discover</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">User interviews, voice habit mapping, and competitive benchmark.</p>
+              </div>
+              <div class="bg-off-white border border-deep-black/15 p-6 flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate tabular-nums">02 — Structure</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Conversational architecture, user flows, and low-fidelity wireframes.</p>
+              </div>
+              <div class="bg-off-white border border-deep-black/15 p-6 flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate tabular-nums">03 — Art Direction</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Editorial typography, dusty pink &amp; chocolate palette, and waveform states.</p>
+              </div>
+              <div class="bg-off-white border border-deep-black/15 p-6 flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate tabular-nums">04 — Prototype</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Interactive mobile flows, usability refinement, and final UI kit.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 & 08 — USER FLOWS & WIREFRAMES -->
+      <section class="py-20 max-w-7xl mx-auto px-6 md:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- 07 — User Flows -->
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">07 — User Flows</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">
+              Primary Voice Journey
+            </h2>
+            <div class="flex flex-col gap-3">
+              <div class="border border-light-outline-variant bg-light-surface-container-lowest p-4 flex items-center justify-between">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">1. Tap / Voice Wake Trigger</span>
+                <span class="material-symbols-outlined text-chocolate" aria-hidden="true">mic</span>
+              </div>
+              <div class="border border-light-outline-variant bg-light-surface-container-lowest p-4 flex items-center justify-between">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">2. Live Waveform &amp; Intent Recognition</span>
+                <span class="material-symbols-outlined text-chocolate" aria-hidden="true">graphic_eq</span>
+              </div>
+              <div class="border border-light-outline-variant bg-dusty-pink/35 p-4 flex items-center justify-between">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-chocolate">3. Editorial Summary &amp; Confirmation</span>
+                <span class="material-symbols-outlined text-chocolate" aria-hidden="true">check_circle</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 08 — Wireframes -->
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">08 — Wireframes</span>
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">
+              Low-Fidelity Screen Skeletons
+            </h2>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="border border-dashed border-light-outline bg-light-surface-container-low p-4 h-56 flex flex-col justify-between">
+                <div class="h-2 w-10 bg-light-outline-variant"></div>
+                <div class="w-12 h-12 rounded-full border border-light-outline mx-auto"></div>
+                <div class="h-6 w-full border border-light-outline-variant"></div>
+              </div>
+              <div class="border border-dashed border-light-outline bg-light-surface-container-low p-4 h-56 flex flex-col justify-between">
+                <div class="h-2 w-12 bg-light-outline-variant"></div>
+                <div class="flex flex-col gap-2">
+                  <div class="h-2 w-full bg-light-outline-variant"></div>
+                  <div class="h-2 w-4/5 bg-light-outline-variant"></div>
+                </div>
+                <div class="h-8 w-8 rounded-full border border-light-outline mx-auto"></div>
+              </div>
+              <div class="border border-dashed border-light-outline bg-light-surface-container-low p-4 h-56 flex flex-col justify-between">
+                <div class="h-2 w-10 bg-light-outline-variant"></div>
+                <div class="h-16 border border-light-outline-variant"></div>
+                <div class="h-6 w-full bg-light-outline-variant"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 09, 10, 11 — INTERFACE DESIGN, MAIN FEATURES & FINAL SCREENS -->
+      <section class="py-20 bg-dusty-pink/25 border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col gap-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-6 flex flex-col gap-4">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">09 — Interface Design</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Tactile Typography &amp; Soft Contrast
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                [Interface Design Placeholder — Document the visual system chosen for the Voice App: typography, spacing, and calming voice state indicators.]
+              </p>
+            </div>
+            <div class="lg:col-span-6 flex flex-col gap-4">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">10 — Main Features</span>
+              <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <li class="bg-light-surface-container-lowest border border-light-outline-variant p-4 font-body text-body-sm text-light-on-surface">01. [Feature Placeholder — Ambient Listening]</li>
+                <li class="bg-light-surface-container-lowest border border-light-outline-variant p-4 font-body text-body-sm text-light-on-surface">02. [Feature Placeholder — Smart Transcripts]</li>
+                <li class="bg-light-surface-container-lowest border border-light-outline-variant p-4 font-body text-body-sm text-light-on-surface">03. [Feature Placeholder — Custom Voice Tone]</li>
+                <li class="bg-light-surface-container-lowest border border-light-outline-variant p-4 font-body text-body-sm text-light-on-surface">04. [Feature Placeholder — Quick Actions]</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- 11 — FINAL SCREENS SHOWCASE -->
+          <div class="flex flex-col gap-6">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">11 — Final Screens</span>
+            <div class="border border-light-outline-variant bg-light-surface-container-lowest p-3">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmXXUDXCta2e7szexfZTGAXMaDKPbUQUdcvpXif3F3XzorHkyx7e9gTBHR5EDyigLM7F_xjnklpZRWkFt64Aei3Suv5dZmwBF86SNvNxMU6MQLAWpP1Wq21xg122t63yuZvh7wFoiXHwbG00f0uI7U9QuLf4p7PTZ-70GHH2AyejoJ8tTcvqDKMbj8TFOupellKmEJVef_RIeS26OGSYwRcV1t2PgrBnFC8VmivV2Eo1mnYDmGdcHzuFc_wg" alt="Final high-fidelity screens of Charlotte Nonet&#39;s Voice App" class="w-full h-96 md:h-[520px] object-cover" data-stitch-original-src="50f54da307b35d84===../../images/voice_app_mockups.jpg">
+            </div>
+          </div>
+
+          <!-- 12 — KEY LEARNINGS -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant p-8 md:p-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            <div class="md:col-span-4">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-chocolate">12 — Key Learnings</span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface mt-2">
+                Reflections &amp; Next Steps
+              </h2>
+            </div>
+            <div class="md:col-span-8">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                [Key Learnings Placeholder — Insert Charlotte&#39;s actual project takeaways, user testing observations, and future iterations once available.]
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Matching Minimal Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant py-8 px-6 md:px-12">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface">CHARLOTTE NONET</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Digital Creative Portfolio • © 2026</p>
+        <a href="../charlotte-portfolio-desktop/CharlotteNonetPortfolio.html#contact" class="font-label text-label-sm uppercase text-chocolate border-b border-chocolate pb-0.5">Contact</a>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
